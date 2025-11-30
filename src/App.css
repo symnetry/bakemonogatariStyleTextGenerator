@@ -1,0 +1,30 @@
+/* App.css */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+
+/* 控制面板抽屉样式 */
+.control-drawer .ant-drawer-body {
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* 预览面板样式 */
+.preview-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 确保画布容器能够正确缩放 */
+.preview-container {
+  transition: transform 0.3s ease;
+  transform-origin: center center;
+}
